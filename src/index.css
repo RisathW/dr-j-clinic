@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-clinic-gold: #d4af37;
+  --color-clinic-gold-light: #f3e5ab;
+  --color-clinic-black: #111111;
+  --color-clinic-gray: #1a1a1a;
+  /* Adding the new fonts */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Montserrat', sans-serif;
+}
